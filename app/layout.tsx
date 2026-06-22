@@ -27,8 +27,10 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <div className="border-2">NAVBAR</div>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <div className="border-2 flex justify-center m-4 p-2">NAVBAR</div>
+        {children}
+        </body>
     </html>
   );
 }

@@ -18,7 +18,7 @@ interface iTodo{
 }
 
 function Todo({title,completed}: iTodo){
-    return <div>
+    return <div className="flex justify-center">
         {title} {completed?"done":"not done"}
     </div>
 }
